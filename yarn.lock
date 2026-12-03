@@ -1565,10 +1565,10 @@ loose-envify@^1.4.0:
   dependencies:
     js-tokens "^3.0.0 || ^4.0.0"
 
-lucide-react@^1.51.0:
-  version "1.77.0"
-  resolved "https://registry.npmjs.org/lucide-react/-/lucide-react-1.77.0.tgz#4d37be5f21367ba69edbc45bda7ae71fb4c74303"
-  integrity sha512-VS6sOi8ZUH1qm6swBL/tpI4xAhB6pFTdHvw3pfCJD+DaTJwpyynVzfOS6mdyMZ+OCdY/GMSQbqinOMOPbNSrQA==
+lucide-react@^1.84.0:
+  version "1.84.0"
+  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.84.0.tgz#4670f76f76fb5b8f7827ee7d2d033977956f798f"
+  integrity sha512-kTIK/SVxMHW/d7hpjgleufRON3s6iWOvv7w9C8AeGQDYM4tDyWp58xltDHzlh7+x2uydNevrr7FgiAv0/dynLA==
 
 magic-string@^1.1.0:
   version "1.4.5"
